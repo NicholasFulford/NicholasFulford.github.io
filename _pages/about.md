@@ -23,6 +23,5 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-My name is Nic Fulford, an Applied Mathematics MSc student at Imperial College London. Prior to this, I studied Mathematics at Homerton College, University of Cambridge. I am currently working as a part-time research assistant with Dr. Devraj Basu at the University of Strathclyde on two concurrent projects applying persistent homology and topological data analysis. 
-
+My name is Nic Fulford, an Applied Mathematics MSc student at Imperial College London. Prior to this, I studied Mathematics at Homerton College, University of Cambridge.
 I'm interested in areas of mathematics with applications to cutting-edge technology, such as the theory of quantum computation and, more recently, developments in AI security. 
