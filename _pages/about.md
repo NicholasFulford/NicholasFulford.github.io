@@ -24,4 +24,5 @@ latest_posts:
 ---
 
 My name is Nic Fulford, an Applied Mathematics MSc student at Imperial College London. Prior to this, I studied Mathematics at Homerton College, University of Cambridge.
+
 I'm interested in areas of mathematics with applications to cutting-edge technology, such as the theory of quantum computation and, more recently, developments in AI security. 
